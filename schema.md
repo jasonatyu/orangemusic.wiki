@@ -7,6 +7,8 @@
 | id     | integer | not null, primary key |
 | email     | string | not null, indexed, unique |
 | username     | string      |   not null, indexed, unique |
+| profile_picture_url     | string      |   |
+| is_private     | boolean      |  not null |
 | password_digest     | string      |   not null |
 | session_token | string     |    not null, indexed, unique |
 
