@@ -62,6 +62,7 @@
 | id     | integer | not null, primary key |
 | name     | string | not null |
 | description     | string |  |
+| playlist_image_url     | string |  |
 
 * has many `playlists users`
 * has many `playlists songs`
