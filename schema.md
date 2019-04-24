@@ -41,6 +41,7 @@
 | year     | integer | not null |
 | category     | string |  |
 | studio     | string |  |
+| description     | text |  |
 | artist_id     | integer | not null, indexed |
 | album_artwork_url     | string | |
 
@@ -53,6 +54,7 @@
 | ------------- | ------------- | ----- |
 | id     | integer | not null, primary key |
 | name     | string | not null |
+| description     | text |  |
 | artist_image_url     | string | |
 
 * has many `albums`
