@@ -1,4 +1,4 @@
-# Orange Music Database Schema
+# Database Schema
 
 ## users
 
@@ -27,7 +27,7 @@
 
 * belongs to `artist`
 * belongs to `album` 
-* has many `playlist songs`
+* has many `playlists songs`
 * has many `songs users`
 
 ## albums
@@ -63,8 +63,8 @@
 | name     | string | not null |
 | description     | string |  |
 
-* has many `user_playlists`
-* has many `playlist_songs`
+* has many `playlists users`
+* has many `playlists songs`
 
 ## playlists_users
 
