@@ -1,4 +1,4 @@
-## Orange Music
+## Orange Music Design Docs
 
 * [schema](https://github.com/jasonatyu/orangemusic/wiki/schema) 
 
