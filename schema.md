@@ -16,6 +16,7 @@
 * has many `followers` 
 * has many `followings`
 * has many `songs users`
+* can set profile to `private` or `public`
 
 ## songs
 
