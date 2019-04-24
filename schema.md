@@ -12,10 +12,10 @@
 | password_digest     | string      |   not null |
 | session_token | string     |    not null, indexed, unique |
 
-* has many `playlists users`
+* has many `playlists`
 * has many `followers` 
 * has many `followings`
-* has many `songs users`
+* has many `songs`
 * can set profile to `private` or `public`
 
 ## songs
@@ -30,8 +30,8 @@
 
 * belongs to `artist`
 * belongs to `album` 
-* has many `playlists songs`
-* has many `songs users`
+* has many `playlists`
+* has many `users`
 
 ## albums
 
@@ -70,8 +70,8 @@
 | description     | string |  |
 | playlist_image_url     | string |  |
 
-* has many `playlists users`
-* has many `playlists songs`
+* has many `users`
+* has many `songs`
 
 ## playlists_users
 
