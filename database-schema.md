@@ -69,6 +69,8 @@
 | name     | string | not null |
 | description     | string |  |
 | playlist_image_url     | string |  |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * has many `users`
 * has many `songs`
