@@ -95,18 +95,24 @@
         id: 20,
         name: "Matoma",
         description: "",
+        album_ids: [9],
+        song_ids: [1],
         artist_image_url: "https://unsplash.com/photos/0k39-3943"
       },
       21: {
         id: 21,
         name: "Beyonce",
         description: "",
+        album_ids: [10],
+        song_ids: [2],
         artist_image_url: "https://unsplash.com/photos/0kxj-3049"
       },
       22: {
         id: 22,
         name: "Billie Eilish",
         description: "",
+        album_ids: [11],
+        song_ids: [3, 4],
         artist_image_url: "https://unsplash.com/photos/fjdk-394k"
       }
     },
@@ -116,7 +122,7 @@
         name: "Gym tunes",
         description: "Songs for getting swoll",
         user_id: 1, 
-        song_ids: [1,2],
+        song_ids: [1, 2],
         playlist_image_url: "https://unsplash.com/photos/T4pyizC6G1k"
       },
       50: {
@@ -181,7 +187,7 @@
   },
   ui: {
     loading: true/false,
-    queued_song_ids: [3,2]
+    queued_song_ids: [3, 2]
   },
   errors: {
     login: ["User with that username or password does not exist"],
