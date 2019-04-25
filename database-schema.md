@@ -86,7 +86,7 @@
 
 * belongs to `playlist`
 * belongs to `song`
-* index on `[:playlist_id, :song_id]`
+* index on `[:playlist_id, :song_id]`, unique
 
 ## songs_users
 
@@ -98,7 +98,7 @@
 
 * belongs to `user`
 * belongs to `song`
-* index on `[:song_id, :user_id]`
+* index on `[:song_id, :user_id]`, unique 
 
 ## followers_followings (***bonus***)
 
@@ -110,4 +110,4 @@
 
 * belongs to `following`
 * belongs to `follower`
-* index on `[:follower_id, :following_id]`
+* index on `[:follower_id, :following_id]`, unique
