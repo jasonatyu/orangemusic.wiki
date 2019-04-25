@@ -1,5 +1,3 @@
-### sample state for Orange Music
-
 ```javascript
 {
   entities: {
