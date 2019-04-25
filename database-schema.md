@@ -27,12 +27,13 @@
 | time    | time | not null |
 | song_url    | string | not null |
 | artist_id     | integer | not null, indexed |
-| album_id     | integer      |   |
+| album_id     | integer      | not null, indexed  |
 
 * belongs to `artist`
 * belongs to `album` 
 * has many `playlists`
 * has many `users`
+* ***note*** `album` is the `song` for singles
 
 ## albums
 
