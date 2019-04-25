@@ -108,6 +108,7 @@
         playlist_image_url: "https://unsplash.com/photos/T4pyizC6G1k"
       },
       50: {
+        id: 50,
         name: "Party songs",
         description: "Songs for the dinner party",
         user_id: 2,
@@ -116,61 +117,50 @@
     },
     playlists_songs: {
       88: {
-        id: 88,
         playlist_id: 49,
         song_id: 1
       },
       89: {
-        id: 89,
         playlist_id: 49,
         song_id: 2
       },
       90: {
-        id: 90,
         playlist_id: 50,
         song_id: 1
       },
       91: {
-        id: 90,
         playlist_id: 50,
         song_id: 3
       }
     },
     songs_users: {
       100: {
-        id: 100,
         song_id: 1,
         user_id: 3
       },
       101: {
-        id: 101,
         song_id: 2,
         user_id: 1
       },
       102: {
-        id: 102,
         song_id: 2,
         user_id: 3
       },
       103: {
-        id: 103,
         song_id: 3,
         user_id: 3
       }
     },
     followers_followings: {
       29: {
-        id: 29,
         follower_id: 1,
         following_id: 2
       },
       30: {
-        id: 30,
         follower_id: 2,
         following_id: 1
       },
       31: {
-        id: 31,
         follower_id: 1,
         following_id: 3
       }
