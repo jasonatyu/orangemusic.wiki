@@ -49,6 +49,14 @@
         artist_id: 22,
         album_id: 11
       },
+      4: {
+        id: 4,
+        title: "xanny",
+        time: 4:03,
+        song_url: "https://bit.ly/2KZXdms",
+        artist_id: 22,
+        album_id: 11
+      },
     },
     albums: {
       9: {
@@ -57,7 +65,8 @@
         year: 2018,
         category: "Dance",
         description: "",
-        artist_id: 20
+        artist_id: 20,
+        song_ids: [1],
         album_artwork_url: "https://unsplash.com/photos/9QjbejABFn8"
       },
       10: {
@@ -67,6 +76,7 @@
         category: "Pop",
         description: "" ,
         artist_id: 21,
+        song_ids = [2],
         album_artwork_url: "https://unsplash.com/photos/bsU_7Ln2E2Y"
       },
       11: {
@@ -76,6 +86,7 @@
         category: "Alternative",
         description: "",
         artist_id: 22,
+        song_ids: [3, 4],
         album_artwork_url: "https://unsplash.com/photos/0khu-rgbjzo"
       },
     },
@@ -105,6 +116,7 @@
         name: "Gym tunes",
         description: "Songs for getting swoll",
         user_id: 1, 
+        song_ids: [1,2],
         playlist_image_url: "https://unsplash.com/photos/T4pyizC6G1k"
       },
       50: {
@@ -112,6 +124,7 @@
         name: "Party songs",
         description: "Songs for the dinner party",
         user_id: 2,
+        song_ids: [1, 3],
         playlist_image_url: "https://unsplash.com/photos/aso6SYJZGps"
       }
     },
@@ -167,7 +180,8 @@
     }
   },
   ui: {
-    loading: true/false
+    loading: true/false,
+    queued_song_ids: [3,2]
   },
   errors: {
     login: ["User with that username or password does not exist"],
