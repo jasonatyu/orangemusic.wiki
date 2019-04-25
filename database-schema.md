@@ -24,7 +24,7 @@
 | ------------- | ------------- | ----- |
 | id     | integer | not null, primary key |
 | title     | string | not null |
-| time    | integer | not null |
+| time    | time | not null |
 | artist_id     | integer | not null, indexed |
 | album_id     | integer      |   not null, indexed |
 
