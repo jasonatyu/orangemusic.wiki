@@ -33,7 +33,7 @@
 * belongs to `album` 
 * has many `playlists`
 * has many `users`
-* ***note*** `album` is the `song` for singles
+* **note**: `album` is the `song` for singles
 
 ## albums
 
