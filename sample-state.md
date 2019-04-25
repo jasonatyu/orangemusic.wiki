@@ -95,21 +95,18 @@
         id: 20,
         name: "Matoma",
         description: "",
-        album_ids: [9],
         artist_image_url: "https://unsplash.com/photos/0k39-3943"
       },
       21: {
         id: 21,
         name: "Beyonce",
         description: "",
-        album_ids: [10],
         artist_image_url: "https://unsplash.com/photos/0kxj-3049"
       },
       22: {
         id: 22,
         name: "Billie Eilish",
         description: "",
-        album_ids: [11],
         artist_image_url: "https://unsplash.com/photos/fjdk-394k"
       }
     },
