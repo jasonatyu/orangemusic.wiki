@@ -69,23 +69,12 @@
 | name     | string | not null |
 | description     | string |  |
 | playlist_image_url     | string |  |
+| user_id     | integer | not null  |
 | created_at     | datetime      |   not null |
 | updated_at | datetime     |    not null |
 
-* has many `users`
-* has many `songs`
-
-## playlists_users
-
-| column name   | data type     | details  |
-| ------------- | ------------- | ----- |
-| id     | integer | not null, primary key |
-| user_id     | integer | not null |
-| playlist_id     | integer | not null  |
-
 * belongs to `user`
-* belongs to `playlist`
-* index on `[:user_id, :playlist_id]`
+* has many `songs`
 
 ## playlists_songs
 
