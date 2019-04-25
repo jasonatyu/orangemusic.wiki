@@ -13,10 +13,10 @@
 | updated_at | datetime     |    not null |
 
 * has many `playlists`
-* has many `followers` 
-* has many `followings`
 * has many `songs`
-* can set profile to `private` or `public`
+* has many `followers` ***bonus***
+* has many `followings` ***bonus***
+* can set profile to `private` or `public` ***bonus***
 
 ## songs
 
