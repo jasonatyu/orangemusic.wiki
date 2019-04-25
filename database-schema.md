@@ -25,6 +25,7 @@
 | id     | integer | not null, primary key |
 | title     | string | not null |
 | time    | time | not null |
+| song_url    | string | not null |
 | artist_id     | integer | not null, indexed |
 | album_id     | integer      |   not null, indexed |
 
