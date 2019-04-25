@@ -6,21 +6,21 @@
         id: 1,
         email: "taylor.swift@gmail.com",
         username: "tswift89",
-        profile_picture_url: "https://unsplash.com/photos/LVMG26EQfsk"
+        profile_picture_url: "https://unsplash.com/photos/LVMG26EQfsk",
         is_private: false 
       },
       2: {
         id: 2,
         email: "drake@hotmail.com",
         username: "drake",
-        profile_picture_url: "https://unsplash.com/photos/gxC8OUPUeUU"
+        profile_picture_url: "https://unsplash.com/photos/gxC8OUPUeUU",
         is_private: false
       },
       3: {
         id: 3,
         email: "zedd@gmail.com",
         username: "zedd90",
-        profile_picture_url: "https://unsplash.com/photos/0YHIlxeCuhg"
+        profile_picture_url: "https://unsplash.com/photos/0YHIlxeCuhg",
         is_private: true
       }
     },
@@ -28,21 +28,21 @@
       1: {
         id: 1,
         title: "One In a Million",
-        time: "3:50",
+        time: 3:50,
         artist_id: 20,
         album_id: 9      
       },
       2: {
         id: 2,
-        title: "Formation"
-        time: "3:26"
+        title: "Formation",
+        time: 3:26,
         artist_id: 21,
         album_id: 10 
       },
       3: {
         id: 3,
         title: "bad guy",
-        time: "3:14"
+        time: 3:14,
         artist_id: 22,
         album_id: 11
       },
@@ -51,8 +51,8 @@
       9: {
         id: 9,
         title: "One In a Million",
-        year: 2018
-        category: "Dance"
+        year: 2018,
+        category: "Dance",
         description: "",
         artist_id: 20
         album_artwork_url: "https://unsplash.com/photos/9QjbejABFn8"
@@ -91,7 +91,7 @@
       },
       22: {
         id: 22,
-        name: "Billie Ellish"
+        name: "Billie Ellish",
         description: "",
         artist_image_url: "https://unsplash.com/photos/fjdk-394k"
       }
@@ -99,13 +99,13 @@
     playlists: {
       49: {
         id: 49,
-        name: "Gym tunes"
-        description: "Songs for getting swoll"
+        name: "Gym tunes",
+        description: "Songs for getting swoll",
         user_id: 1, 
         playlist_image_url: "https://unsplash.com/photos/T4pyizC6G1k"
       },
       50: {
-        name: "Party songs"
+        name: "Party songs",
         description: "Songs for the dinner party",
         user_id: 2,
         playlist_image_url: "https://unsplash.com/photos/aso6SYJZGps"
@@ -124,12 +124,12 @@
       },
       90: {
         id: 90,
-        playlist_id: 50
+        playlist_id: 50,
         song_id: 1
       },
       91: {
         id: 90,
-        playlist_id: 50
+        playlist_id: 50,
         song_id: 3
       }
     },
