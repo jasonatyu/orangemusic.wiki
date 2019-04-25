@@ -100,7 +100,7 @@
 * belongs to `song`
 * index on `[:song_id, :user_id]`
 
-## followers_followings
+## followers_followings (***bonus***)
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
