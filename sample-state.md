@@ -32,7 +32,7 @@
         title: "One In a Million",
         time: "3:50",
         artist_id: 20,
-        album_id: 1       
+        album_id: 9      
       },
       2: {
         id: 2,
