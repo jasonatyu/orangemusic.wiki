@@ -42,7 +42,6 @@
 | title     | string | not null |
 | year     | integer | not null |
 | category     | string |  |
-| studio     | string |  |
 | description     | text |  |
 | artist_id     | integer | not null, indexed |
 | album_artwork_url     | string | |
