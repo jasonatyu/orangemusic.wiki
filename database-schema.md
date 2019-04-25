@@ -27,7 +27,7 @@
 | time    | time | not null |
 | song_url    | string | not null |
 | artist_id     | integer | not null, indexed |
-| album_id     | integer      |   not null, indexed |
+| album_id     | integer      |   |
 
 * belongs to `artist`
 * belongs to `album` 
