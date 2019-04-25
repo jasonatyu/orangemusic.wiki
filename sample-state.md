@@ -94,7 +94,7 @@
       },
       22: {
         id: 22,
-        name: "Billie Ellish",
+        name: "Billie Eilish",
         description: "",
         artist_image_url: "https://unsplash.com/photos/fjdk-394k"
       }
