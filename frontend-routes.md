@@ -25,9 +25,11 @@ The following routes, defined in App, will render components between NavBar and 
    * `AlbumsIndex`
       * `AlbumIndexItem`
 * `/user/:userId/artists` (User's Library)
-   * `ArtistIndex`      
+   * `ArtistsIndex`
+      * `ArtistsIndexItem`      
 * `/user/:userId/playlists`
    * `PlaylistsIndex`
+      * `PlaylistsIndexItem`
 * `/playlists/:playlistId`
    * `PlaylistsShow`
 * `/albums/:albumId`
