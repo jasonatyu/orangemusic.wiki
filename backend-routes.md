@@ -8,6 +8,8 @@
 
 * `GET /api/users/:id` - returns user profile page 
 * `GET /api/users/:id/songs` - returns users's songs 
+* `POST `/api/users/:user_id/songs/:id` - add a song to a User's library
+* `DELETE `/api/users/:user_id/songs/:id` - remove a song from a User's library
 * `GET /api/users/:id/albums` - returns users's albums
 * `GET /api/users/:id/playlists` - returns users's playlists 
 * `POST /api/users` - sign up 
