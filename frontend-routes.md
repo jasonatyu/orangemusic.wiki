@@ -12,6 +12,7 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/`
    * `Splash`
+   * `Library Nav Component` (Authenticated)
 * `/login`
    * `SessionForm`
 * `/signup`
@@ -19,9 +20,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/users/:userId` 
    * `Profile Component`
       * `PlaylistsIndex`
-         * `PlaylistsIndexItem`
-* `/users/:userId/library`
-   * `Library Nav Component` 
+         * `PlaylistsIndexItem`   
 * `/users/:userId/songs` (User's Library)
    * `SongsIndex`
       * `SongsIndexItem`
