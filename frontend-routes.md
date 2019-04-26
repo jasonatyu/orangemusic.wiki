@@ -14,20 +14,20 @@ The following routes, defined in App, will render components between NavBar and 
    * `SessionForm`
 * `/signup`
    * `SessionForm`
-* `/user/:userId` 
+* `/users/:userId` 
    * `Profile Component`
       * `PlaylistsIndex`
          * `PlaylistsIndexItem`
-* `/user/:userId/songs` (User's Library)
+* `/users/:userId/songs` (User's Library)
    * `SongsIndex`
       * `SongsIndexItem`
-* `/user/:userId/albums` (User's Library)
+* `/users/:userId/albums` (User's Library)
    * `AlbumsIndex`
       * `AlbumIndexItem`
-* `/user/:userId/artists` (User's Library)
+* `/users/:userId/artists` (User's Library)
    * `ArtistsIndex`
       * `ArtistsIndexItem`      
-* `/user/:userId/playlists`
+* `/users/:userId/playlists`
    * `PlaylistsIndex`
       * `PlaylistsIndexItem`
 * `/playlists/:playlistId`
@@ -38,10 +38,10 @@ The following routes, defined in App, will render components between NavBar and 
    * `SongsShow`
 * `/artists/:artistId`
    * `ArtistShow`
-      * `/artist/:artistId/albums/`
+      * `/artists/:artistId/albums/`
          * `AlbumsIndex`
             * `AlbumsIndexItem`
-      * `/artist/:artistId/songs/`
+      * `/artists/:artistId/songs/`
          * `SongsIndex`
             * `SongsIndexItem`
 
