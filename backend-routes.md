@@ -30,16 +30,23 @@
 * `POST /api/playlists/` - create a playlist 
 * `PATCH /api/playlists/:id` - edit a playlist
 * `DELETE /api/playlists/:id` - remove a playlist 
+* `GET /api/playlists/:id/songs` - returns songs from a playlist 
+* `POST /api/playlists/:playlist_id/songs/:id` - add song to playlist 
+* `DELETE /api/playlists/:playlist_id/songs/:id` - remove song from playlist 
 
 ### `albums`
 
 * `GET /api/albums` - returns relevant albums (filtered by data)
 * `GET /api/albums/:id` - returns an album  
+* `GET /api/albums/:album_id/songs` - returns songs from album 
 
 ### `artists`
 
 * `GET /api/artists` - returns relevant artists (filtered by data)
 * `GET /api/artists/:id` - returns an artist  
+* `GET /api/artists/:artist_id/songs` - returns relevant songs from artist 
+* `GET /api/artists/:artist_id/albums` - returns relevant albums from artist 
+
 
 
 
