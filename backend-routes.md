@@ -39,7 +39,7 @@
 
 * `GET /api/albums` - returns relevant albums (filtered by data)
 * `GET /api/albums/:id` - returns an album  
-* `GET /api/albums/:album_id/songs` - returns songs from album 
+* `GET /api/albums/:id/songs` - returns songs from album 
 
 ### `artists`
 
