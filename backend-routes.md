@@ -7,6 +7,8 @@
 ### `users`
 
 * `GET /api/users/:id` - returns user profile page 
+* `GET /api/users/:id/songs` - returns users's songs 
+* `GET /api/users/:id/albums` - returns users's albums
 * `GET /api/users/:id/playlists` - returns users's playlists 
 * `POST /api/users` - sign up 
 
