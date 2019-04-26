@@ -3,6 +3,8 @@ Components organized as follows:
 * `Root`
   * `App`
     * `NavBar`
+       * `Music Player Component`
+       * `Search Bar Component` 
     * (main component goes here)
     * `Footer`
 
