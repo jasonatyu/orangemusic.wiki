@@ -25,6 +25,8 @@
 ### `playlists`
 
 * `GET /api/playlists/:id` - returns a playlist  
+* `POST /api/playlists/` - create a playlist 
+* `PATCH /api/playlists/:id` - edit a playlist
 * `DELETE /api/playlists/:id` - remove a playlist 
 
 ### `albums`
