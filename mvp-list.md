@@ -4,7 +4,7 @@ Orange Music, an Apple Music clone, is a music player application that allows us
 
 ### 1. Hosting on Heroku
 
-### 2. New account creation, login, guest/demo login (1 day)
+### 2. New account creation, login, guest/demo login (2 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (viewing their library, playing music, searching for music)
