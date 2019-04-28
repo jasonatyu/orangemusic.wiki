@@ -5,7 +5,9 @@ Components organized as follows:
 * `Root`
   * `App`
     * `NavBar`
-    * (main component goes here)
+         * `Music Player Component` (authenticated)
+         * `Search Bar Component` (authenticated) 
+    * (main component goes here) 
     * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer:
@@ -13,10 +15,9 @@ The following routes, defined in App, will render components between NavBar and 
 * `/` (not authenticated)
    * `Splash`
 * `/` (authenticated)
-   * `Library Navigation`
-   * `Music Player Component`
-   * `Search Bar Component` 
-   * `Search Result Component`
+   * `Library Navigation Component`
+* `/browse` (authenticated)
+   * `Search Results Component (w/ default results)
 * `/login`
    * `SessionForm`
 * `/signup`
