@@ -1,4 +1,4 @@
-## Orange Music Design Docs
+# Orange Music Design Documents
 
 [Orange Music Live](https://github.com/jasonatyu/orangemusic/wiki)
 
