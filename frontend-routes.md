@@ -5,16 +5,18 @@ Components organized as follows:
 * `Root`
   * `App`
     * `NavBar`
-       * `Music Player Component`
-       * `Search Bar Component` 
     * (main component goes here)
     * `Footer`
 
 The following routes, defined in App, will render components between NavBar and Footer:
 
-* `/`
+* `/` (not authenticated)
    * `Splash`
-   * `Library Nav Component` (Authenticated)
+* `/` (authenticated)
+   * `Library Navigation`
+   * `Music Player Component`
+   * `Search Bar Component` 
+   * `Search Result Component`
 * `/login`
    * `SessionForm`
 * `/signup`
@@ -23,16 +25,16 @@ The following routes, defined in App, will render components between NavBar and 
    * `Profile Component`
       * `PlaylistsIndex`
          * `PlaylistsIndexItem`   
-* `/users/:userId/songs` (User's Library)
+* `/library/songs` (User's Library)
    * `SongsIndex`
       * `SongsIndexItem`
-* `/users/:userId/albums` (User's Library)
+* `/library/albums` (User's Library)
    * `AlbumsIndex`
       * `AlbumIndexItem`
-* `/users/:userId/artists` (User's Library)
+* `/library/artists` (User's Library)
    * `ArtistsIndex`
       * `ArtistsIndexItem`      
-* `/users/:userId/playlists`
+* `/library/playlists` (User's Library)
    * `PlaylistsIndex`
       * `PlaylistsIndexItem`
 * `/playlists/:playlistId`
