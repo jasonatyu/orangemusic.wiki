@@ -134,7 +134,7 @@
         playlist_image_url: "https://unsplash.com/photos/aso6SYJZGps"
       }
     },
-    playlists_songs: {
+    playlistsSongs: {
       88: {
         playlist_id: 49,
         song_id: 1
@@ -152,7 +152,7 @@
         song_id: 3
       }
     },
-    songs_users: {
+    songsUsers: {
       100: {
         song_id: 1,
         user_id: 3
@@ -170,7 +170,7 @@
         user_id: 3
       }
     },
-    followers_followings: {
+    followersFollowings: {
       29: {
         follower_id: 1,
         following_id: 2
