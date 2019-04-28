@@ -16,7 +16,7 @@ Orange Music, an Apple Music clone, is a music player application that allows us
 ### 4. Continuous play while navigating site
 * Users can continuously listen to songs in the music player while navigating the site 
 
-### 5. Explore Page
+### 5. Explore page
 * Users can browse songs, artists, albums, and playlists 
 * Users can add songs to their library 
 
