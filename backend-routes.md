@@ -48,8 +48,8 @@
 
 * `GET /api/artists` - returns relevant artists (filtered by data)
 * `GET /api/artists/:id` - returns an artist  
-* `GET /api/artists/:id/songs` - returns relevant songs from artist 
-* `GET /api/artists/:id/albums` - returns relevant albums from artist 
+* `GET /api/artists/:id/songs` - returns songs from artist 
+* `GET /api/artists/:id/albums` - returns albums from artist 
 
 
 
