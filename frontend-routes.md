@@ -15,7 +15,7 @@ The following routes, defined in App, will render components between NavBar and 
 * `/` (not authenticated)
    * `Splash`
 * `/` (authenticated explore page)
-   * Relevant `Index`, `IndexItem`, and `Show` Components
+   * Relevant `Playlists`/`Albums`/`Artists`/`Songs` `Index`, `IndexItem`, and `Show` Components
 * `/login`
    * `SessionForm`
 * `/signup`
