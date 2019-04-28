@@ -2,8 +2,8 @@
 
 [Orange Music Live](https://github.com/jasonatyu/orangemusic/wiki)
 
-* [schema](https://github.com/jasonatyu/orangemusic/wiki/database-schema) 
-* [sample state](https://github.com/jasonatyu/orangemusic/wiki/sample-state)
-* [frontend routes](https://github.com/jasonatyu/orangemusic/wiki/frontend-routes)
-* [backend routes](https://github.com/jasonatyu/orangemusic/wiki/backend-routes)
-* [mvp list](https://github.com/jasonatyu/orangemusic/wiki/mvp-list)
+* [MVP List](https://github.com/jasonatyu/orangemusic/wiki/mvp-list)
+* [Schema](https://github.com/jasonatyu/orangemusic/wiki/database-schema) 
+* [Sample State](https://github.com/jasonatyu/orangemusic/wiki/sample-state)
+* [Frontend Routes](https://github.com/jasonatyu/orangemusic/wiki/frontend-routes)
+* [Backend Routes](https://github.com/jasonatyu/orangemusic/wiki/backend-routes)
