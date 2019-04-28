@@ -14,10 +14,7 @@ The following routes, defined in App, will render components between NavBar and 
 
 * `/` (not authenticated)
    * `Splash`
-* `/` (authenticated)
-   * `Library Navigation Component`
-   * Relevant `Index`, `IndexItem`, and `Show` Components
-* `/browse` (authenticated)
+* `/` (authenticated explore page)
    * Relevant `Index`, `IndexItem`, and `Show` Components
 * `/login`
    * `SessionForm`
