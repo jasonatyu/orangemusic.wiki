@@ -32,8 +32,8 @@
 * `GET /api/playlists` - returns relevant playlists (filtered by data) 
 * `GET /api/playlists/:id` - returns a playlist  
 * `POST /api/playlists/` - create a playlist 
-* `PATCH /api/playlists/:id` - edit a playlist
-* `DELETE /api/playlists/:id` - remove a playlist 
+* `PATCH /api/playlists/:id` - edit a playlist (if user is playlist owner)
+* `DELETE /api/playlists/:id` - remove a playlist (if user is playlist owner)
 * `GET /api/playlists/:id/songs` - returns songs from a playlist 
 * `POST /api/playlists/:playlist_id/songs/:id` - add song to playlist 
 * `DELETE /api/playlists/:playlist_id/songs/:id` - remove song from playlist 
