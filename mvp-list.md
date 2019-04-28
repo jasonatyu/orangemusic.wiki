@@ -24,6 +24,5 @@ Orange Music, an Apple Music clone, is a music player application that allows us
 * Users can follow users
 * Users can see playlists created by users they follow 
 
-### 7. Shuffle Play (Bonus) (1 day)
-* Users can enable Shuffle Play to continuously play songs in their library randomly 
+### 7. Production README (.5 days)
 
