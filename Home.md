@@ -1,3 +1,5 @@
+Welcome to Orange Music!
+
 # Orange Music Design Documents
 
 [Orange Music Live](https://github.com/jasonatyu/orangemusic/wiki)
