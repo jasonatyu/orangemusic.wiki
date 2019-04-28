@@ -30,6 +30,8 @@
 | song_url    | string | not null |
 | artist_id     | integer | not null, indexed, foreign key |
 | album_id     | integer      | not null, indexed, foreign key  |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * belongs to `artist`
 * belongs to `album` 
@@ -48,6 +50,8 @@
 | description     | text |  |
 | artist_id     | integer | not null, indexed, foreign key |
 | album_artwork_url     | string | |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * belongs to `artist`
 * has many `songs`
@@ -60,6 +64,8 @@
 | name     | string | not null |
 | description     | text |  |
 | artist_image_url     | string | |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * has many `albums`
 * has many `songs`
@@ -86,6 +92,8 @@
 | id     | integer | not null, primary key |
 | playlist_id     | integer | not null, indexed, foreign key |
 | song_id     | integer | not null, indexed, foreign key  |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * belongs to `playlist`
 * belongs to `song`
@@ -98,6 +106,8 @@
 | id     | integer | not null, primary key |
 | song_id     | integer | not null, indexed, foreign key |
 | user_id     | integer | not null, indexed, foreign key  |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * belongs to `user`
 * belongs to `song`
@@ -110,6 +120,8 @@
 | id     | integer | not null, primary key |
 | follower_id     | integer | not null, indexed, foreign key |
 | following_id     | integer | not null, indexed, foreign key |
+| created_at     | datetime      |   not null |
+| updated_at | datetime     |    not null |
 
 * belongs to `following`
 * belongs to `follower`
