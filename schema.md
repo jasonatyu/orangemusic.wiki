@@ -3,7 +3,7 @@
 ## `users`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | email     | string | not null, indexed, unique |
 | username     | string      |   not null, indexed, unique |
@@ -23,7 +23,7 @@
 ## `songs`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | title     | string | not null |
 | time    | time | not null |
@@ -40,7 +40,7 @@
 ## `albums`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | title     | string | not null |
 | year     | integer | not null |
@@ -55,7 +55,7 @@
 ## `artists`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | name     | string | not null |
 | description     | text |  |
@@ -67,7 +67,7 @@
 ## `playlists`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | name     | string | not null |
 | description     | string |  |
@@ -82,7 +82,7 @@
 ## `playlists_songs`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | playlist_id     | integer | not null |
 | song_id     | integer | not null  |
@@ -94,7 +94,7 @@
 ## `songs_users`
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | song_id     | integer | not null |
 | user_id     | integer | not null  |
@@ -106,7 +106,7 @@
 ## `followers_followings` (***bonus***)
 
 | column name   | data type     | details  |
-| ------------- | ------------- | ----- |
+| :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
 | follower_id     | integer | not null, indexed |
 | following_id     | integer | not null, indexed |
