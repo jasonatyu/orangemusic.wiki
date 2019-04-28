@@ -18,7 +18,7 @@ The following routes, defined in App, will render components between NavBar and 
    * `Library Navigation Component`
    * Relevant `Index`, `IndexItem`, and `Show` Components
 * `/browse` (authenticated)
-   * `Search Results Component (w/ default results)
+   * Relevant `Index`, `IndexItem`, and `Show` Components
 * `/login`
    * `SessionForm`
 * `/signup`
