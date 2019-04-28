@@ -45,11 +45,5 @@ The following routes, defined in App, will render components between NavBar and 
    * `SongsShow`
 * `/artists/:artistId`
    * `ArtistShow`
-      * `/artists/:artistId/albums/`
-         * `AlbumsIndex`
-            * `AlbumsIndexItem`
-      * `/artists/:artistId/songs/`
-         * `SongsIndex`
-            * `SongsIndexItem`
 
           
