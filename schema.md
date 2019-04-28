@@ -28,8 +28,8 @@
 | title     | string | not null |
 | time    | time | not null |
 | song_url    | string | not null |
-| artist_id     | integer | not null, indexed |
-| album_id     | integer      | not null, indexed  |
+| artist_id     | integer | not null, indexed, foreign key |
+| album_id     | integer      | not null, indexed, foreign key  |
 
 * belongs to `artist`
 * belongs to `album` 
@@ -46,7 +46,7 @@
 | year     | integer | not null |
 | category     | string |  |
 | description     | text |  |
-| artist_id     | integer | not null, indexed |
+| artist_id     | integer | not null, indexed, foreign key |
 | album_artwork_url     | string | |
 
 * belongs to `artist`
@@ -72,7 +72,7 @@
 | name     | string | not null |
 | description     | string |  |
 | playlist_image_url     | string |  |
-| user_id     | integer | not null  |
+| user_id     | integer | not null, indexed, foreign key  |
 | created_at     | datetime      |   not null |
 | updated_at | datetime     |    not null |
 
@@ -84,8 +84,8 @@
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
-| playlist_id     | integer | not null |
-| song_id     | integer | not null  |
+| playlist_id     | integer | not null, indexed, foreign key |
+| song_id     | integer | not null, indexed, foreign key  |
 
 * belongs to `playlist`
 * belongs to `song`
@@ -96,8 +96,8 @@
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
-| song_id     | integer | not null |
-| user_id     | integer | not null  |
+| song_id     | integer | not null, indexed, foreign key |
+| user_id     | integer | not null, indexed, foreign key  |
 
 * belongs to `user`
 * belongs to `song`
@@ -108,8 +108,8 @@
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
 | id     | integer | not null, primary key |
-| follower_id     | integer | not null, indexed |
-| following_id     | integer | not null, indexed |
+| follower_id     | integer | not null, indexed, foreign key |
+| following_id     | integer | not null, indexed, foreign key |
 
 * belongs to `following`
 * belongs to `follower`
