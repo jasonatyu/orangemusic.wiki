@@ -191,9 +191,7 @@
   },
   errors: {
     login: ["User with that username or password does not exist"],
-    user: ["Invalid username or password"],
-    playlist: ["You already added this song to this playlist"],
-    library: ["You already added this song to your library"]
+    user: ["Invalid username or password"]
   },
   session: { currentUserId: 3 }
 }
