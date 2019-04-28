@@ -20,7 +20,7 @@ Orange Music, an Apple Music clone, is a music player application that allows us
 * Users can browse songs, artists, albums, and playlists 
 * Users can add songs to their library 
 
-### 6. Following playlists/Friending users
+### 6. Following users
 * Users can follow users
 * Users can see playlists created by users they follow 
 
