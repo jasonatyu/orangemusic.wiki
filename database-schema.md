@@ -1,4 +1,4 @@
-## users
+## `users`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -18,7 +18,7 @@
 * has many `followings` ***bonus***
 * can set profile to `private` or `public` ***bonus***
 
-## songs
+## `songs`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -35,7 +35,7 @@
 * has many `users`
 * **note**: `album` is the `song` for singles
 
-## albums
+## `albums`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -50,7 +50,7 @@
 * belongs to `artist`
 * has many `songs`
 
-## artists
+## `artists`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -62,7 +62,7 @@
 * has many `albums`
 * has many `songs`
 
-## playlists
+## `playlists`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -77,7 +77,7 @@
 * belongs to `user`
 * has many `songs`
 
-## playlists_songs
+## `playlists_songs`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -89,7 +89,7 @@
 * belongs to `song`
 * index on `[:playlist_id, :song_id]`, unique
 
-## songs_users
+## `songs_users`
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
@@ -101,7 +101,7 @@
 * belongs to `song`
 * index on `[:song_id, :user_id]`, unique 
 
-## followers_followings (***bonus***)
+## `followers_followings` (***bonus***)
 
 | column name   | data type     | details  |
 | ------------- | ------------- | ----- |
