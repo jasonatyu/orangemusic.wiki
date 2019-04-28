@@ -6,22 +6,22 @@
         id: 1,
         email: "taylor.swift@gmail.com",
         username: "tswift89",
-        profile_picture_url: "https://unsplash.com/photos/LVMG26EQfsk",
-        is_private: false 
+        profilePictureUrl: "https://unsplash.com/photos/LVMG26EQfsk",
+        isPrivate: false 
       },
       2: {
         id: 2,
         email: "drake@hotmail.com",
         username: "drake",
-        profile_picture_url: "https://unsplash.com/photos/gxC8OUPUeUU",
-        is_private: false
+        profilePictureUrl: "https://unsplash.com/photos/gxC8OUPUeUU",
+        isPrivate: false
       },
       3: {
         id: 3,
         email: "zedd@gmail.com",
         username: "zedd90",
-        profile_picture_url: "https://unsplash.com/photos/0YHIlxeCuhg",
-        is_private: true
+        profilePictureUrl: "https://unsplash.com/photos/0YHIlxeCuhg",
+        isPrivate: true
       }
     },
     songs: {
@@ -29,33 +29,33 @@
         id: 1,
         title: "One In a Million",
         time: 3:50,
-        song_url: "https://bit.ly/2W7a3VR",
-        artist_id: 20,
-        album_id: 9      
+        songUrl: "https://bit.ly/2W7a3VR",
+        artistId: 20,
+        albumId: 9      
       },
       2: {
         id: 2,
         title: "Formation",
         time: 3:26,
-        song_url: "https://bit.ly/2Vjn2Xv",
-        artist_id: 21,
-        album_id: 10 
+        songUrl: "https://bit.ly/2Vjn2Xv",
+        artistId: 21,
+        albumId: 10 
       },
       3: {
         id: 3,
         title: "bad guy",
         time: 3:14,
-        song_url: "https://bit.ly/2KZXuul",
-        artist_id: 22,
-        album_id: 11
+        songUrl: "https://bit.ly/2KZXuul",
+        artistId: 22,
+        albumId: 11
       },
       4: {
         id: 4,
         title: "xanny",
         time: 4:03,
-        song_url: "https://bit.ly/2KZXdms",
-        artist_id: 22,
-        album_id: 11
+        songUrl: "https://bit.ly/2KZXdms",
+        artistId: 22,
+        albumId: 11
       },
     },
     albums: {
@@ -65,9 +65,9 @@
         year: 2018,
         category: "Dance",
         description: "",
-        artist_id: 20,
-        song_ids: [1],
-        album_artwork_url: "https://unsplash.com/photos/9QjbejABFn8"
+        artistId: 20,
+        songIds: [1],
+        albumArtworkUrl: "https://unsplash.com/photos/9QjbejABFn8"
       },
       10: {
         id: 10,
@@ -75,9 +75,9 @@
         year: 2019,
         category: "Pop",
         description: "" ,
-        artist_id: 21,
-        song_ids = [2],
-        album_artwork_url: "https://unsplash.com/photos/bsU_7Ln2E2Y"
+        artistId: 21,
+        songIds = [2],
+        albumArtworkUrl: "https://unsplash.com/photos/bsU_7Ln2E2Y"
       },
       11: {
         id: 11,
@@ -85,9 +85,9 @@
         year: 2019,
         category: "Alternative",
         description: "",
-        artist_id: 22,
-        song_ids: [3, 4],
-        album_artwork_url: "https://unsplash.com/photos/0khu-rgbjzo"
+        artistId: 22,
+        songIds: [3, 4],
+        albumArtworkUrl: "https://unsplash.com/photos/0khu-rgbjzo"
       },
     },
     artists: {
@@ -95,25 +95,25 @@
         id: 20,
         name: "Matoma",
         description: "",
-        album_ids: [9],
-        song_ids: [1],
-        artist_image_url: "https://unsplash.com/photos/0k39-3943"
+        albumIds: [9],
+        songIds: [1],
+        artistImageUrl: "https://unsplash.com/photos/0k39-3943"
       },
       21: {
         id: 21,
         name: "Beyonce",
         description: "",
-        album_ids: [10],
-        song_ids: [2],
-        artist_image_url: "https://unsplash.com/photos/0kxj-3049"
+        albumIds: [10],
+        songIds: [2],
+        artistImageUrl: "https://unsplash.com/photos/0kxj-3049"
       },
       22: {
         id: 22,
         name: "Billie Eilish",
         description: "",
-        album_ids: [11],
-        song_ids: [3, 4],
-        artist_image_url: "https://unsplash.com/photos/fjdk-394k"
+        albumIds: [11],
+        songIds: [3, 4],
+        artistImageUrl: "https://unsplash.com/photos/fjdk-394k"
       }
     },
     playlists: {
@@ -121,73 +121,73 @@
         id: 49,
         name: "Gym tunes",
         description: "Songs for getting swoll",
-        user_id: 1, 
-        song_ids: [1, 2],
-        playlist_image_url: "https://unsplash.com/photos/T4pyizC6G1k"
+        userId: 1, 
+        songIds: [1, 2],
+        playlistImageUrl: "https://unsplash.com/photos/T4pyizC6G1k"
       },
       50: {
         id: 50,
         name: "Party songs",
         description: "Songs for the dinner party",
-        user_id: 2,
-        song_ids: [1, 3],
-        playlist_image_url: "https://unsplash.com/photos/aso6SYJZGps"
+        userId: 2,
+        songIds: [1, 3],
+        playlistImageUrl: "https://unsplash.com/photos/aso6SYJZGps"
       }
     },
     playlistsSongs: {
       88: {
-        playlist_id: 49,
-        song_id: 1
+        playlistId: 49,
+        songId: 1
       },
       89: {
-        playlist_id: 49,
-        song_id: 2
+        playlistId: 49,
+        songId: 2
       },
       90: {
-        playlist_id: 50,
-        song_id: 1
+        playlistId: 50,
+        songId: 1
       },
       91: {
-        playlist_id: 50,
-        song_id: 3
+        playlistId: 50,
+        songId: 3
       }
     },
     songsUsers: {
       100: {
-        song_id: 1,
-        user_id: 3
+        songId: 1,
+        userId: 3
       },
       101: {
-        song_id: 2,
-        user_id: 1
+        songId: 2,
+        userId: 1
       },
       102: {
-        song_id: 2,
-        user_id: 3
+        songId: 2,
+        userId: 3
       },
       103: {
-        song_id: 3,
-        user_id: 3
+        songId: 3,
+        userId: 3
       }
     },
     followersFollowings: {
       29: {
-        follower_id: 1,
-        following_id: 2
+        followerId: 1,
+        followingId: 2
       },
       30: {
-        follower_id: 2,
-        following_id: 1
+        followerId: 2,
+        followingId: 1
       },
       31: {
-        follower_id: 1,
-        following_id: 3
+        followerId: 1,
+        followingId: 3
       }
     }
   },
   ui: {
     loading: true/false,
-    queued_song_ids: [3, 2]
+    queuedSongIds: [3, 2]
   },
   errors: {
     login: ["User with that username or password does not exist"],
