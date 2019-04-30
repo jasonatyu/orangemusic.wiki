@@ -191,7 +191,9 @@
     currentSongId: 1,
     isPlaying: true/false,
     shufflePlay: true/false, 
-    repeat: none/once/all
+    repeat: none/once/all,
+    showLibraryNav: true/false,
+    showSongOptions: true/false
   },
   errors: {
     login: ["User with that username or password does not exist"],
