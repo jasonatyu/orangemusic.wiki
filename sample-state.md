@@ -189,7 +189,9 @@
     loading: true/false,
     queuedSongIds: [3, 2],
     currentSongId: 1,
-    isPlaying: true/false
+    isPlaying: true/false,
+    shufflePlay: true/false, 
+    repeat: none/once/all
   },
   errors: {
     login: ["User with that username or password does not exist"],
