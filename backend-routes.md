@@ -34,7 +34,7 @@
 * `POST /api/playlists/` - create a playlist 
 * `PATCH /api/playlists/:id` - edit a playlist (if user is playlist owner)
 * `DELETE /api/playlists/:id` - remove a playlist (if user is playlist owner)
-* `POST /api/playlists/:playlist_id/songs/:id` - add song to playlist 
+* `POST /api/playlists/:playlist_id/songs/` - add song to playlist 
 * `DELETE /api/playlists/:playlist_id/songs/:id` - remove song from playlist 
 
 ### `albums`
