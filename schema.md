@@ -80,7 +80,7 @@
 * belongs to `user`
 * has many `songs`
 
-## `playlists_songs`
+## `playlist_songs`
 
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
@@ -94,7 +94,7 @@
 * belongs to `song`
 * index on `[:playlist_id, :song_id]`, unique
 
-## `songs_users`
+## `user_songs`
 
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
@@ -108,7 +108,7 @@
 * belongs to `song`
 * index on `[:song_id, :user_id]`, unique 
 
-## `followers_followings`
+## `follower_followings`
 
 | column name   | data type     | details  |
 | :------------- | :------------- | :----- |
