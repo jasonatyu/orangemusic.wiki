@@ -7,6 +7,7 @@
         email: "taylor.swift@gmail.com",
         username: "tswift89",
         profilePictureUrl: "https://unsplash.com/photos/LVMG26EQfsk",
+        song_ids = [1,3],
         isPrivate: false 
       },
       2: {
@@ -14,6 +15,7 @@
         email: "drake@hotmail.com",
         username: "drake",
         profilePictureUrl: "https://unsplash.com/photos/gxC8OUPUeUU",
+        song_ids = [2,3],
         isPrivate: false
       },
       3: {
@@ -21,6 +23,7 @@
         email: "zedd@gmail.com",
         username: "zedd90",
         profilePictureUrl: "https://unsplash.com/photos/0YHIlxeCuhg",
+        song_ids = [3,7],
         isPrivate: true
       }
     },
@@ -132,42 +135,6 @@
         userId: 2,
         songIds: [1, 3],
         playlistImageUrl: "https://unsplash.com/photos/aso6SYJZGps"
-      }
-    },
-    playlistsSongs: {
-      88: {
-        playlistId: 49,
-        songId: 1
-      },
-      89: {
-        playlistId: 49,
-        songId: 2
-      },
-      90: {
-        playlistId: 50,
-        songId: 1
-      },
-      91: {
-        playlistId: 50,
-        songId: 3
-      }
-    },
-    songsUsers: {
-      100: {
-        songId: 1,
-        userId: 3
-      },
-      101: {
-        songId: 2,
-        userId: 1
-      },
-      102: {
-        songId: 2,
-        userId: 3
-      },
-      103: {
-        songId: 3,
-        userId: 3
       }
     },
     followersFollowings: {
