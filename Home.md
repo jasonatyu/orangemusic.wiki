@@ -2,7 +2,7 @@ Welcome to Orange Music!
 
 # Orange Music Design Documents
 
-[Orange Music Live](https://orange-music.herokuapp.com/)
+[Orange Music Live](http://www.orangemusic.xyz/)
 
 * [MVP List](https://github.com/jasonatyu/orangemusic/wiki/mvp-list)
 * [Schema](https://github.com/jasonatyu/orangemusic/wiki/schema) 
